@@ -1,0 +1,1 @@
+Crud completo feito com o poderoso framework Laravel 6
